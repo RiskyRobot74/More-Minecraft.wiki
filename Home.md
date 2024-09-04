@@ -107,7 +107,8 @@ Power Pickaxe - ![Pic](https://cdn.modrinth.com/data/cached_images/327f575dc99ce
 
 Power Shovel - ![Pic](https://cdn.modrinth.com/data/cached_images/3955e01f52f98f13d5ac73e62cfcaa1d19a99202.png)
 
-
+***
+## Pages
 
 
 
