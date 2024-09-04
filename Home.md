@@ -109,6 +109,4 @@ Power Shovel - ![Pic](https://cdn.modrinth.com/data/cached_images/3955e01f52f98f
 
 ***
 ## Pages
-
-
-
+[Advancements](https://github.com/RiskyRobot74/More-Minecraft/wiki/Advancements)
